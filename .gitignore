@@ -1,0 +1,12 @@
+# Go build artifacts
+/server
+/server.exe
+*.exe
+*.test
+
+# Rust build artifacts (legacy)
+/target
+**/*.rs.bk
+Cargo.lock
+
+# 練習デ�
