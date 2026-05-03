@@ -9,4 +9,13 @@
 **/*.rs.bk
 Cargo.lock
 
-# 練習デ�
+# Practice data is not committed (privacy)
+data/
+sessions.jsonl
+sessions.csv
+records.jsonl
+
+# OS / Editor
+.DS_Store
+.idea/
+.vscode/
